@@ -1,0 +1,37 @@
+
+ .items{
+  display: grid;
+  grid-template-columns:repeat(4, 1fr);
+  background-color:whitesmoke;
+  font-size: 20px;
+
+
+
+ }
+.form-items{
+  font-size:20px;
+  height: 200px;
+  width: 50px;
+
+}
+
+ body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background:lightsteelblue;
+    }
+
+    .contact-form {
+      margin: 100px;
+      background: whitesmoke;
+      padding: 120px;
+      border-radius: 12px;
+      margin-left: 120px;
+  }
+h2{
+
+
+  background-color: whitesmoke;
+
+}
+  

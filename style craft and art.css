@@ -1,0 +1,40 @@
+
+
+.craft-grid img {
+  width: 70%;
+  border-radius: 5px;
+
+}
+.items
+{display: grid;
+  background-color:lightskyblue ;
+  padding: 30px;
+}
+
+
+.body {
+  font-family:sans-serif ;
+  margin: 20px;
+  padding: 10px;
+  background: white;
+}
+
+header h1 {
+  background:whitesmoke;
+  color: BLUE;
+  padding: 20px;
+  text-align: center;
+}
+.craft-grid article {
+  background: green;
+  padding:10px;
+
+}main {
+  padding: 20px;
+}
+
+.craft-grid {
+  display: grid;
+  flex-wrap: wrap;
+gap:20px;
+}

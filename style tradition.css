@@ -1,0 +1,53 @@
+
+
+
+.grid-container{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 50px;
+	grid-gap: 10px;
+	border-color: solid;
+;
+
+}
+.items{
+	background-color: lightskyblue;
+	border: 15px solid;
+	font-size: 35px;
+	border-radius: 20px;
+	
+
+
+}.item1{
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	background-color:darkorange;
+	font-size: 20px;
+	border-radius: 30px;
+
+
+
+}
+.item3{
+	background-color: whitesmoke;
+
+
+}
+.item9{
+	display: grid;
+	background-color: whitesmoke;
+}
+
+
+h1{
+	font-size: 50px;
+	color:black;
+	background-color: whitesmoke;
+	text-align:center;
+
+}
+body{
+
+	background-image:url(images/flag.jpg)
+
+}
